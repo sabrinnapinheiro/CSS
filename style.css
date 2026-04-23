@@ -1,0 +1,21 @@
+#interno{
+    background-color: deeppink;
+}
+h4{
+    background-color: mediumorchid;
+    color: black;
+    text-align: center; 
+}
+#externo{
+    background-color: mediumvioletred;
+    color: black;
+}
+#CSS{
+    background-color: plum;
+    color: violet;
+}
+.paragrafo{
+    background-color: hotpink;
+    text-align: center;
+    color: black;
+}
